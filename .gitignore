@@ -1,0 +1,5 @@
+node_modules/
+news.db
+news.db-shm
+news.db-wal
+last-screenshot.png

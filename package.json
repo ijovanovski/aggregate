@@ -1,0 +1,37 @@
+{
+  "name": "ai1",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "a1": "tsx a1.ts",
+    "news": "tsx a1.ts --news",
+    "news-watch": "tsx a1.ts --news-watch",
+    "agent": "tsx a1.ts --agent",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@ai-sdk/openai": "^3.0.30",
+    "ai": "^6.0.94",
+    "ai-sdk-ollama": "^3.8.0",
+    "better-sqlite3": "^12.6.2",
+    "node-cron": "^4.2.1",
+    "node-llama-cpp": "^3.18.1",
+    "ollama": "^0.6.3",
+    "ollama-node": "^0.1.28",
+    "puppeteer": "^24.38.0",
+    "rss-parser": "^3.13.0",
+    "sharp": "^0.34.5",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^25.3.0",
+    "ts-node": "^10.9.2"
+  }
+}

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "ai",
+    "label": "AI & Tech",
+    "emoji": "🤖",
+    "keywords": [
+      "AI",
+      "artificial intelligence",
+      "OpenAI",
+      "Google AI",
+      "Microsoft",
+      "LLM",
+      "GPT",
+      "ChatGPT",
+      "Gemini",
+      "tech giant",
+      "machine learning"
+    ]
+  },
+  {
+    "id": "war",
+    "label": "War & Conflict",
+    "emoji": "⚔️",
+    "keywords": [
+      "war",
+      "airstrike",
+      "missile",
+      "attack",
+      "troops",
+      "military",
+      "killed",
+      "conflict",
+      "ceasefire",
+      "invasion",
+      "offensive"
+    ]
+  },
+  {
+    "id": "economy",
+    "label": "Economy",
+    "emoji": "📈",
+    "keywords": [
+      "inflation",
+      "recession",
+      "oil price",
+      "Fed",
+      "interest rate",
+      "stock market",
+      "GDP",
+      "unemployment",
+      "tariff",
+      "trade war",
+      "bond",
+      "crypto",
+      "oil",
+      "gas",
+      "energy"
+    ]
+  },
+  {
+    "id": "climate",
+    "label": "Climate",
+    "emoji": "🌱",
+    "keywords": [
+      "climate",
+      "emissions",
+      "carbon",
+      "flood",
+      "wildfire",
+      "drought",
+      "renewable energy",
+      "COP",
+      "net zero",
+      "temperature"
+    ]
+  },
+  {
+    "id": "politics",
+    "label": "Politics",
+    "emoji": "🏛️",
+    "keywords": [
+      "Trump",
+      "Biden",
+      "election",
+      "Congress",
+      "Senate",
+      "White House",
+      "president",
+      "vote",
+      "policy",
+      "democrat",
+      "republican"
+    ]
+  },
+  {
+    "id": "health",
+    "label": "Health",
+    "emoji": "🏥",
+    "keywords": [
+      "vaccine",
+      "pandemic",
+      "virus",
+      "outbreak",
+      "WHO",
+      "FDA",
+      "cancer",
+      "drug",
+      "hospital",
+      "disease",
+      "epidemic"
+    ]
+  }
+]
